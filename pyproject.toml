@@ -1,0 +1,96 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sentinel-cloud-security"
+version = "1.0.0"
+description = "Autonomous Cloud Security Posture Remediation with Reinforcement Learning"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "SENTINEL Team" },
+]
+keywords = ["cloud-security", "reinforcement-learning", "cspm", "aws", "remediation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "stable-baselines3>=2.3.0",
+    "gymnasium>=0.29.0",
+    "torch>=2.1.0",
+    "torch-geometric>=2.5.0",
+    "boto3>=1.34.0",
+    "botocore>=1.34.0",
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "pydantic>=2.5.0",
+    "rich>=13.7.0",
+    "click>=8.1.0",
+    "networkx>=3.2.0",
+    "numpy>=1.26.0",
+    "structlog>=24.1.0",
+    "tenacity>=8.2.0",
+    "httpx>=0.26.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.0",
+    "jinja2>=3.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.1.0",
+    "ruff>=0.2.0",
+    "mypy>=1.8.0",
+    "localstack>=3.0.0",
+    "moto[all]>=5.0.0",
+    "pre-commit>=3.6.0",
+]
+dashboard = [
+    "nodejs-bin>=18.0.0",
+]
+
+[project.scripts]
+sentinel = "sentinel.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sentinel-cloud/sentinel"
+Documentation = "https://sentinel-cloud.github.io/sentinel"
+Repository = "https://github.com/sentinel-cloud/sentinel"
+Issues = "https://github.com/sentinel-cloud/sentinel/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sentinel"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "S", "B", "A", "C4", "PT"]
+ignore = ["S101", "S603", "S607"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+    "slow: marks tests as slow",
+    "integration: marks integration tests",
+    "localstack: requires localstack",
+]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
