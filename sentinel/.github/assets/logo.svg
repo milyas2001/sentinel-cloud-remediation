@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#0d1117"/>
+  <!-- Watchtower base -->
+  <path d="M45 95 L50 60 L70 60 L75 95 Z" fill="#1c2128" stroke="#eab308" stroke-width="1.5"/>
+  <!-- Watchtower middle section -->
+  <path d="M48 60 L48 45 L72 45 L72 60 Z" fill="#1c2128" stroke="#eab308" stroke-width="1.5"/>
+  <!-- Watchtower top / beacon housing -->
+  <path d="M43 45 L60 28 L77 45 Z" fill="#1c2128" stroke="#eab308" stroke-width="1.5"/>
+  <!-- Beacon light center -->
+  <circle cx="60" cy="38" r="5" fill="#eab308" opacity="1"/>
+  <!-- Beacon glow -->
+  <circle cx="60" cy="38" r="9" fill="#eab308" opacity="0.25"/>
+  <circle cx="60" cy="38" r="14" fill="#eab308" opacity="0.10"/>
+  <!-- Radiating light beams -->
+  <line x1="60" y1="24" x2="60" y2="14" stroke="#eab308" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+  <line x1="72" y1="28" x2="80" y2="20" stroke="#eab308" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <line x1="48" y1="28" x2="40" y2="20" stroke="#eab308" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <line x1="78" y1="36" x2="88" y2="33" stroke="#eab308" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  <line x1="42" y1="36" x2="32" y2="33" stroke="#eab308" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  <line x1="80" y1="44" x2="90" y2="44" stroke="#eab308" stroke-width="1.5" opacity="0.35" stroke-linecap="round"/>
+  <line x1="40" y1="44" x2="30" y2="44" stroke="#eab308" stroke-width="1.5" opacity="0.35" stroke-linecap="round"/>
+  <!-- Window slots on tower -->
+  <rect x="55" y="50" width="10" height="6" rx="1" fill="#eab308" opacity="0.5"/>
+  <rect x="53" y="70" width="6" height="8" rx="1" fill="#eab308" opacity="0.3"/>
+  <rect x="61" y="70" width="6" height="8" rx="1" fill="#eab308" opacity="0.3"/>
+  <!-- Ground line -->
+  <line x1="30" y1="95" x2="90" y2="95" stroke="#eab308" stroke-width="1.5" opacity="0.4" stroke-linecap="round"/>
+</svg>

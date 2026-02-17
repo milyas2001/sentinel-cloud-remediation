@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <rect width="1600" height="900" rx="12" fill="#0d1117"/>
+  <!-- Window chrome bar -->
+  <rect y="0" width="1600" height="40" rx="12" fill="#161b22"/>
+  <rect y="20" width="1600" height="20" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="20" r="6" fill="#febc2e"/>
+  <circle cx="64" cy="20" r="6" fill="#28c840"/>
+  <text x="800" y="25" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13" text-anchor="middle">SENTINEL — Security Posture Dashboard</text>
+  <!-- Left sidebar -->
+  <rect x="0" y="40" width="240" height="860" fill="#161b22"/>
+  <rect x="0" y="40" width="240" height="860" fill="none" stroke="#30363d" stroke-width="1"/>
+  <!-- Sidebar logo area -->
+  <circle cx="36" cy="72" r="12" fill="#eab308" opacity="0.2"/>
+  <circle cx="36" cy="72" r="6" fill="#eab308"/>
+  <text x="56" y="77" fill="#e6edf3" font-family="system-ui,sans-serif" font-size="15" font-weight="bold">SENTINEL</text>
+  <!-- Sidebar nav items -->
+  <rect x="12" y="104" width="216" height="36" rx="6" fill="#eab308" opacity="0.12"/>
+  <text x="44" y="127" fill="#eab308" font-family="system-ui,sans-serif" font-size="13" font-weight="600">Overview</text>
+  <text x="44" y="167" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Posture Scanner</text>
+  <text x="44" y="199" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Remediation Agent</text>
+  <text x="44" y="231" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Blast Radius</text>
+  <text x="44" y="263" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Policy Compliance</text>
+  <text x="44" y="295" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Audit Log</text>
+  <text x="44" y="327" fill="#8b949e" font-family="system-ui,sans-serif" font-size="13">Settings</text>
+  <!-- Header bar -->
+  <rect x="240" y="40" width="1360" height="56" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="272" y="74" fill="#e6edf3" font-family="system-ui,sans-serif" font-size="18" font-weight="bold">Security Posture Overview</text>
+  <rect x="1380" y="52" width="100" height="32" rx="6" fill="#eab308" opacity="0.15"/>
+  <text x="1430" y="73" fill="#eab308" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle" font-weight="600">Run Scan</text>
+  <!-- Stats cards row -->
+  <!-- Card 1: Risk Score -->
+  <rect x="272" y="116" width="250" height="130" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="272" y="116" width="4" height="130" rx="2" fill="#ef4444"/>
+  <text x="296" y="146" fill="#8b949e" font-family="system-ui,sans-serif" font-size="12">RISK SCORE</text>
+  <text x="296" y="200" fill="#ef4444" font-family="system-ui,sans-serif" font-size="48" font-weight="bold">24</text>
+  <text x="352" y="200" fill="#8b949e" font-family="system-ui,sans-serif" font-size="16">/ 100</text>
+  <text x="296" y="228" fill="#22c55e" font-family="system-ui,sans-serif" font-size="12">▼ 12 from last scan</text>
+  <!-- Card 2: Remediation Success -->
+  <rect x="542" y="116" width="250" height="130" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="542" y="116" width="4" height="130" rx="2" fill="#22c55e"/>
+  <text x="566" y="146" fill="#8b949e" font-family="system-ui,sans-serif" font-size="12">REMEDIATION SUCCESS</text>
+  <text x="566" y="200" fill="#22c55e" font-family="system-ui,sans-serif" font-size="48" font-weight="bold">94%</text>
+  <text x="566" y="228" fill="#8b949e" font-family="system-ui,sans-serif" font-size="12">1,247 of 1,326 resolved</text>
+  <!-- Card 3: Policy Compliance -->
+  <rect x="812" y="116" width="250" height="130" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="812" y="116" width="4" height="130" rx="2" fill="#eab308"/>
+  <text x="836" y="146" fill="#8b949e" font-family="system-ui,sans-serif" font-size="12">POLICY COMPLIANCE</text>
+  <text x="836" y="200" fill="#eab308" font-family="system-ui,sans-serif" font-size="48" font-weight="bold">87%</text>
+  <text x="836" y="228" fill="#8b949e" font-family="system-ui,sans-serif" font-size="12">218 / 250 policies met</text>
+  <!-- Card 4: Active Findings -->
+  <rect x="1082" y="116" width="250" height="130" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <rect x="1082" y="116" width="4" height="130" rx="2" fill="#8b5cf6"/>
+  <text x="1106" y="146" fill="#8b949e" font-family="system-ui,sans-serif" font-size="12">ACTIVE FINDINGS</text>
+  <text x="1106" y="200" fill="#8b5cf6" font-family="system-ui,sans-serif" font-size="48" font-weight="bold">79</text>
+  <text x="1106" y="228" fill="#ef4444" font-family="system-ui,sans-serif" font-size="12">12 critical · 29 high · 38 medium</text>
+  <!-- Main chart: Remediation Success Rate over time -->
+  <rect x="272" y="268" width="700" height="380" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="296" y="300" fill="#e6edf3" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Remediation Success Rate</text>
+  <text x="920" y="300" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11" text-anchor="end">Last 30 days</text>
+  <!-- Y-axis labels -->
+  <text x="306" y="340" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">100%</text>
+  <text x="312" y="400" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">75%</text>
+  <text x="312" y="460" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">50%</text>
+  <text x="312" y="520" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">25%</text>
+  <text x="318" y="580" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">0%</text>
+  <!-- Grid lines -->
+  <line x1="340" y1="336" x2="940" y2="336" stroke="#30363d" stroke-width="0.5"/>
+  <line x1="340" y1="396" x2="940" y2="396" stroke="#30363d" stroke-width="0.5"/>
+  <line x1="340" y1="456" x2="940" y2="456" stroke="#30363d" stroke-width="0.5"/>
+  <line x1="340" y1="516" x2="940" y2="516" stroke="#30363d" stroke-width="0.5"/>
+  <line x1="340" y1="576" x2="940" y2="576" stroke="#30363d" stroke-width="0.5"/>
+  <!-- Chart area fill -->
+  <path d="M340 516 L400 490 L460 470 L520 440 L580 420 L640 380 L700 370 L760 355 L820 348 L880 340 L940 336 L940 576 L340 576 Z" fill="#eab308" opacity="0.08"/>
+  <!-- Chart line -->
+  <path d="M340 516 L400 490 L460 470 L520 440 L580 420 L640 380 L700 370 L760 355 L820 348 L880 340 L940 336" fill="none" stroke="#eab308" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Data points -->
+  <circle cx="340" cy="516" r="4" fill="#eab308"/>
+  <circle cx="460" cy="470" r="4" fill="#eab308"/>
+  <circle cx="580" cy="420" r="4" fill="#eab308"/>
+  <circle cx="700" cy="370" r="4" fill="#eab308"/>
+  <circle cx="820" cy="348" r="4" fill="#eab308"/>
+  <circle cx="940" cy="336" r="4" fill="#eab308"/>
+  <!-- X-axis labels -->
+  <text x="340" y="600" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Jan 18</text>
+  <text x="460" y="600" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Jan 24</text>
+  <text x="580" y="600" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Jan 30</text>
+  <text x="700" y="600" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Feb 5</text>
+  <text x="820" y="600" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Feb 11</text>
+  <text x="920" y="600" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Feb 17</text>
+  <!-- Right panel: Blast Radius Visualization -->
+  <rect x="992" y="268" width="340" height="380" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="1016" y="300" fill="#e6edf3" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Blast Radius Map</text>
+  <!-- Central node -->
+  <circle cx="1162" cy="440" r="22" fill="#ef4444" opacity="0.2" stroke="#ef4444" stroke-width="1.5"/>
+  <circle cx="1162" cy="440" r="8" fill="#ef4444"/>
+  <!-- Radius rings -->
+  <circle cx="1162" cy="440" r="50" fill="none" stroke="#eab308" stroke-width="0.8" opacity="0.3" stroke-dasharray="4 3"/>
+  <circle cx="1162" cy="440" r="85" fill="none" stroke="#eab308" stroke-width="0.6" opacity="0.2" stroke-dasharray="4 3"/>
+  <circle cx="1162" cy="440" r="120" fill="none" stroke="#eab308" stroke-width="0.4" opacity="0.1" stroke-dasharray="4 3"/>
+  <!-- Connected nodes -->
+  <line x1="1162" y1="440" x2="1200" y2="400" stroke="#30363d" stroke-width="1"/>
+  <circle cx="1200" cy="400" r="6" fill="#eab308"/>
+  <line x1="1162" y1="440" x2="1120" y2="405" stroke="#30363d" stroke-width="1"/>
+  <circle cx="1120" cy="405" r="6" fill="#eab308"/>
+  <line x1="1162" y1="440" x2="1210" y2="460" stroke="#30363d" stroke-width="1"/>
+  <circle cx="1210" cy="460" r="6" fill="#22c55e"/>
+  <line x1="1162" y1="440" x2="1130" y2="480" stroke="#30363d" stroke-width="1"/>
+  <circle cx="1130" cy="480" r="6" fill="#22c55e"/>
+  <line x1="1162" y1="440" x2="1190" y2="500" stroke="#30363d" stroke-width="1"/>
+  <circle cx="1190" cy="500" r="6" fill="#eab308"/>
+  <line x1="1162" y1="440" x2="1100" y2="450" stroke="#30363d" stroke-width="1"/>
+  <circle cx="1100" cy="450" r="6" fill="#22c55e"/>
+  <!-- Secondary nodes -->
+  <line x1="1200" y1="400" x2="1240" y2="375" stroke="#30363d" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="1240" cy="375" r="4" fill="#8b949e" opacity="0.5"/>
+  <line x1="1200" y1="400" x2="1230" y2="420" stroke="#30363d" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="1230" cy="420" r="4" fill="#8b949e" opacity="0.5"/>
+  <line x1="1120" y1="405" x2="1085" y2="380" stroke="#30363d" stroke-width="0.5" opacity="0.6"/>
+  <circle cx="1085" cy="380" r="4" fill="#8b949e" opacity="0.5"/>
+  <!-- Legend -->
+  <circle cx="1020" cy="610" r="5" fill="#ef4444"/>
+  <text x="1032" y="614" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Critical</text>
+  <circle cx="1090" cy="610" r="5" fill="#eab308"/>
+  <text x="1102" y="614" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Warning</text>
+  <circle cx="1160" cy="610" r="5" fill="#22c55e"/>
+  <text x="1172" y="614" fill="#8b949e" font-family="system-ui,sans-serif" font-size="10">Safe</text>
+  <!-- Bottom panel: Policy Compliance breakdown -->
+  <rect x="272" y="668" width="1060" height="200" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="296" y="700" fill="#e6edf3" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Policy Compliance Breakdown</text>
+  <!-- Compliance bars -->
+  <text x="296" y="738" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">IAM Policies</text>
+  <rect x="440" y="725" width="540" height="16" rx="4" fill="#21262d"/>
+  <rect x="440" y="725" width="507" height="16" rx="4" fill="#22c55e" opacity="0.7"/>
+  <text x="990" y="738" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">94%</text>
+  <text x="296" y="768" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">Network Security</text>
+  <rect x="440" y="755" width="540" height="16" rx="4" fill="#21262d"/>
+  <rect x="440" y="755" width="464" height="16" rx="4" fill="#eab308" opacity="0.7"/>
+  <text x="990" y="768" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">86%</text>
+  <text x="296" y="798" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">Data Encryption</text>
+  <rect x="440" y="785" width="540" height="16" rx="4" fill="#21262d"/>
+  <rect x="440" y="785" width="491" height="16" rx="4" fill="#22c55e" opacity="0.7"/>
+  <text x="990" y="798" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">91%</text>
+  <text x="296" y="828" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">Logging &amp; Monitoring</text>
+  <rect x="440" y="815" width="540" height="16" rx="4" fill="#21262d"/>
+  <rect x="440" y="815" width="410" height="16" rx="4" fill="#ef4444" opacity="0.7"/>
+  <text x="990" y="828" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">76%</text>
+  <text x="296" y="858" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">Container Security</text>
+  <rect x="440" y="845" width="540" height="16" rx="4" fill="#21262d"/>
+  <rect x="440" y="845" width="448" height="16" rx="4" fill="#eab308" opacity="0.7"/>
+  <text x="990" y="858" fill="#8b949e" font-family="system-ui,sans-serif" font-size="11">83%</text>
+</svg>
