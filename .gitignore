@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# ML artifacts
+*.pt
+*.pth
+*.onnx
+*.zip
+ml/checkpoints/
+ml/logs/
+ml/tensorboard/
+wandb/
+
+# Environment
+.env
+.env.local
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node / Dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/build/
+dashboard/.next/
+
+# LocalStack
+.localstack/
+volume/
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Docker
+*.log
+docker-compose.override.yml
